@@ -1,4 +1,6 @@
 # 飯田橋大学入学試験
+## リンク
+飯田橋大学入学試験の結果を知るには[このページ](https://hamiltonsys.github.io/assessment/assessment.html)にアクセスしてください
 ## 仕様
 合否が
 
