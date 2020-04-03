@@ -9,6 +9,6 @@
 * 不合格C
 * 不合格D
 * 不合格E
-により表示されます。  
 
+により表示されます。  
 なお、この合否判定の方式は[東京大学の合否判定](https://www.u-tokyo.ac.jp/ja/admissions/undergraduate/e01_02_01.html)を真似したものです。
